@@ -1,0 +1,27 @@
+body{
+    font-family: 'Roboto mono', monospace;
+    overflow: hidden;/* Prevent scrolling  during transition*/
+}
+.font-pixel{
+    font-family: 'Press Start 2P', cursive;
+}
+/* 3D container for the flip effect */
+.perspective {
+    perspective: 1000px;
+    
+}
+/* the flipper element */
+.flipper{
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+
+}
+/* hide the back of the panel */
+.front, .back {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+/* Front panel is visible by default */
+.back {
+    transform: rotateY(180deg);
+} 
